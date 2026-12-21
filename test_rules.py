@@ -16,6 +16,7 @@ LIMIT_CASES = [
     # add TC1 and TC2 here, one per line
     (2, 100, True),  # TC1
     (2, 99, False),  # TC2
+    (1 , 100,False),
 ]
 
 # order_status(total_sar)  ->  "ready" or "on_hold"
