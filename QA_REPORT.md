@@ -28,3 +28,31 @@ The order status condition was corrected to use the minimum order amount instead
 The reported bug was verified through successful test execution.
 6. Conclusion
 All six tests passed successfully for the tested commit. The group order rules behave as expected for the executed test cases.
+
+## 7. Additional Test Verification
+
+**Tested by:** Fatimah
+**Role:** QA Tester
+**Tested commit:** 75791d6
+
+### Objective
+Improve test coverage by adding a rejection test.
+
+### Additional Test Case
+- Input: 1 person, 100 SAR
+- Expected result: Rejected
+- Actual result: Rejected
+
+### Test Execution
+- Framework: pytest
+- Command: python -m pytest -v
+
+### Updated Test Results
+- Total tests: 7
+- Passed: 7
+- Failed: 0
+
+### Conclusion
+All seven tests passed, including the additional
+single-person rejection test.
+
