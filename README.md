@@ -16,7 +16,7 @@ Group order rules:
 - Delivery costs are shared equally.
 - Orders below 100 SAR are placed on hold.
 
-Final test results: 6 passed, 0 failed.
+Final test results: 7 passed, 0 failed.
 
 ## How to add a change
 
@@ -54,4 +54,4 @@ see the [QA Test Report](QA_REPORT.md).
 | Nassab Alahmadi | Product Owner | nassabalahmadi |
 | Yara Alradaddi | Software Developer | yara67956-byte |
 | Fatimah Almutery | QA Tester | Fatimahl |
-| Mayar Albad rni | QA Engineer | maayyaar8-cell |
+| Mayar Albadrani | QA Engineer | maayyaar8-cell |
