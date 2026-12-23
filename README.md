@@ -24,11 +24,34 @@ Final test results: 6 passed, 0 failed.
 2. Make changes, run the tests, and commit.
 3. Open a pull request, request a review, and merge after approval.
 
+
+## Usage Examples
+
+| Number of People | Total Amount | Order Accepted | Order Status |
+| --- | --- | --- | --- |
+| 2 | 100 SAR | Yes | ready |
+| 2 | 99 SAR | No | on_hold |
+| 1 | 100 SAR | No | ready |
+
+## Quality Assurance
+
+The project was tested using pytest to verify
+the group order rules and boundary conditions.
+
+### Final Test Results
+
+- Total tests: 7
+- Passed: 7
+- Failed: 0
+
+For detailed test cases and verification results,
+see the [QA Test Report](QA_REPORT.md).
+
 ## Team
 
 | Name | Role | GitHub username |
 | --- | --- | --- |
 | Nassab Alahmadi | Product Owner | nassabalahmadi |
 | Yara Alradaddi | Software Developer | yara67956-byte |
-| Fatimah Almutery | QA Tester | fati67 |
-| Mayar Albad rni | QA Engineer | mayorcutie |
+| Fatimah Almutery | QA Tester | Fatimahl |
+| Mayar Albad rni | QA Engineer | maayyaar8-cell |
